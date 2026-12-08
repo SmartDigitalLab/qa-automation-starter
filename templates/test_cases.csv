@@ -1,0 +1,3 @@
+﻿ID,Scenario,Preconditions,Steps,Expected result,Actual result,Status
+TC-001,Required email,Form open,Submit empty email,Email field is invalid because it is empty,,Not Run
+
